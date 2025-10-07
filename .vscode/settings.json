@@ -1,0 +1,39 @@
+{
+  // Activa ESLint en VS Code
+  "eslint.enable": true,
+
+  // Indica que ESLint debe validar archivos JavaScript
+  "eslint.validate": [
+    "javascript",
+    "javascriptreact",
+    "typescript",      // opcional si mezclas TS
+    "typescriptreact"  // opcional si mezclas TS
+  ],
+
+  // Corre acciones de ESLint al guardar
+  "editor.codeActionsOnSave": {
+    "source.fixAll": "always",          // arregla todos los problemas que se puedan
+    "source.fixAll.eslint": "explicit" // aplica ESLint específicamente
+  },
+
+  // Habilita sugerencias de tipo usando @ts-check en JS
+  "javascript.implicitProjectConfig.checkJs": true,
+
+  // Habilita la validación de JS con TS para autocompletado
+  "javascript.validate.enable": true,
+
+  // Control de errores de variables no definidas (integración ESLint)
+  "eslint.options": {
+    "extensions": [".js", ".mjs", ".cjs"]
+  },
+
+  // Habilita linting en tiempo real
+  "editor.quickSuggestions": {
+    "other": true,
+    "comments": false,
+    "strings": true
+  },
+
+  // Autocompletado más agresivo y rápido
+  "editor.suggest.snippetsPreventQuickSuggestions": false
+}
